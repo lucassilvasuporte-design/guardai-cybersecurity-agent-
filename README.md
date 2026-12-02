@@ -84,12 +84,5 @@ As capturas de tela e demais evidências do desenvolvimento do projeto são orga
 
 evidencias/
 
-👤 Autor
-Lucas da Silva Coelho
 
-Profissional de Segurança da Informação.
 
-📄 Licença
-Este projeto está disponibilizado sob a licença MIT.
-
-Consulte o arquivo LICENSE para mais informações.
